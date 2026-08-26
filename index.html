@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>LUMIÈRE Beauty Studio | Premium Beauty Experience</title>
+
+  <meta name="description" content="LUMIÈRE Beauty Studio — fictional premium beauty studio demonstration website.">
+
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= LOADING SCREEN ================= -->
+  <div class="loader" id="loader">
+    <div>
+      <span class="loader-logo">LUMIÈRE</span>
+      <span class="loader-line"></span>
+      <small>BEAUTY STUDIO</small>
+    </div>
+  </div>
+
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+
+    <a href="#home" class="brand">
+      LUMI<span>È</span>RE
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#artists">Our Artists</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#booking" class="nav-book">Book Now</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
+
+  </header>
+
+
+  <!-- ================= HERO ================= -->
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        <p class="kicker">A NEW LANGUAGE OF BEAUTY</p>
+
+        <h1>
+          Beauty, <em>crafted</em><br>
+          around you.
+        </h1>
+
+        <p class="hero-copy">
+          A personal approach to beauty, designed around your individuality,
+          your style and the way you want to feel.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-gold">
+            Book Your Experience <span>→</span>
+          </a>
+
+          <a href="#services" class="text-link">
+            Explore Services <span>↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-note">
+        EST. 2026 <span></span> LUXURY BEAUTY
+      </div>
+
+      <div class="hero-credit">
+        LUMIÈRE BEAUTY STUDIO
+      </div>
+
+    </section>
+
+
+    <!-- ================= INTRO ================= -->
+    <section class="section intro reveal">
+
+      <div class="intro-number">01</div>
+
+      <div>
+        <p class="kicker dark">THE LUMIÈRE PHILOSOPHY</p>
+
+        <h2>
+          Beauty should feel<br>
+          <em>entirely your own.</em>
+        </h2>
+      </div>
+
+      <p class="intro-copy">
+        We believe exceptional beauty begins with understanding the person
+        in front of us. Every detail, every service and every moment is
+        designed to feel personal.
+      </p>
+
+    </section>
+
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section services" id="services">
+
+      <div class="section-top reveal">
+        <div>
+          <p class="kicker dark">OUR SERVICES</p>
+          <h2>Made for your<br><em>individual style.</em></h2>
+        </div>
+
+        <p>
+          Thoughtful services, expert hands and a little extra attention
+          to every detail.
+        </p>
+      </div>
+
+
+      <div class="service-grid reveal">
+
+        <article class="service-card">
+          <span>01 / HAIR</span>
+          <h3>Signature Haircut</h3>
+          <p>A personalized cut designed around your features and lifestyle.</p>
+          <strong>Starting at $85</strong>
+          <button data-service="Signature Haircut">Book this service →</button>
+        </article>
+
+        <article class="service-card">
+          <span>02 / COLOR</span>
+          <h3>Hair Coloring</h3>
+          <p>Dimensional color created to look effortless, modern and natural.</p>
+          <strong>Starting at $140</strong>
+          <button data-service="Hair Coloring">Book this service →</button>
+        </article>
+
+        <article class="service-card">
+          <span>03 / STYLE</span>
+          <h3>Styling & Blowout</h3>
+          <p>A polished finish for everyday confidence or a special occasion.</p>
+          <strong>Starting at $65</strong>
+          <button data-service="Styling & Blowout">Book this service →</button>
+        </article>
+
+        <article class="service-card">
+          <span>04 / CARE</span>
+          <h3>Hair Treatment</h3>
+          <p>Restorative rituals designed to bring strength and shine back.</p>
+          <strong>Starting at $75</strong>
+          <button data-service="Hair Treatment">Book this service →</button>
+        </article>
+
+        <article class="service-card">
+          <span>05 / BEAUTY</span>
+          <h3>Nails & Beauty</h3>
+          <p>Refined details and beauty treatments made for your moment.</p>
+          <strong>Starting at $55</strong>
+          <button data-service="Nails & Beauty">Book this service →</button>
+        </article>
+
+        <article class="service-card">
+          <span>06 / BRIDAL</span>
+          <h3>Bridal Services</h3>
+          <p>A complete beauty experience for one of life's biggest moments.</p>
+          <strong>Starting at $250</strong>
+          <button data-service="Bridal Services">Book this service →</button>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= ARTISTS ================= -->
+    <section class="section" id="artists">
+
+      <div class="section-top reveal">
+        <div>
+          <p class="kicker dark">OUR ARTISTS</p>
+          <h2>The people behind<br><em>the experience.</em></h2>
+        </div>
+
+        <p>
+          Meet our fictional demonstration team of artists, each bringing
+          their own creative perspective.
+        </p>
+      </div>
+
+
+      <div class="artist-grid">
+
+        <article class="artist reveal">
+          <div class="artist-img">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Demonstration portrait of Sofia Laurent">
+          </div>
+          <h3>Sofia Laurent</h3>
+          <p>Creative Director</p>
+          <small>Fictional professional created for this demonstration project.</small>
+        </article>
+
+        <article class="artist reveal">
+          <div class="artist-img">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=900&q=85" alt="Demonstration portrait of Maya Reed">
+          </div>
+          <h3>Maya Reed</h3>
+          <p>Color Specialist</p>
+          <small>Fictional professional created for this demonstration project.</small>
+        </article>
+
+        <article class="artist reveal">
+          <div class="artist-img">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Demonstration portrait of Elena Rossi">
+          </div>
+          <h3>Elena Rossi</h3>
+          <p>Hair Stylist</p>
+          <small>Fictional professional created for this demonstration project.</small>
+        </article>
+
+        <article class="artist reveal">
+          <div class="artist-img">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=85" alt="Demonstration portrait of Naomi Blake">
+          </div>
+          <h3>Naomi Blake</h3>
+          <p>Beauty Artist</p>
+          <small>Fictional professional created for this demonstration project.</small>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section gallery" id="gallery">
+
+      <div class="gallery-head reveal">
+        <p class="kicker">THE LUMIÈRE EDIT</p>
+        <h2>Details worth<br><em>looking closer at.</em></h2>
+      </div>
+
+
+      <div class="masonry reveal">
+
+        <button class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=85" alt="Beauty demonstration">
+        </button>
+
+        <button class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1200&q=85" alt="Hair styling demonstration">
+        </button>
+
+        <button class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=700&q=85" alt="Salon demonstration">
+        </button>
+
+        <button class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=85" alt="Hair color demonstration">
+        </button>
+
+        <button class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=85" alt="Beauty style demonstration">
+        </button>
+
+        <button class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85" alt="Beauty studio atmosphere">
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="experience" id="about">
+
+      <div class="experience-img"></div>
+
+      <div class="experience-copy reveal">
+        <p class="kicker">MORE THAN AN APPOINTMENT</p>
+
+        <h2>
+          Take a moment.<br>
+          <em>Make it yours.</em>
+        </h2>
+
+        <p>
+          LUMIÈRE is imagined as a space where beauty slows down. A place
+          for conversation, creativity and the simple pleasure of taking
+          time for yourself.
+        </p>
+
+        <a href="#booking" class="text-link light">
+          Discover your experience →
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section reviews">
+
+      <p class="kicker dark center">WORDS FROM OUR DEMO CLIENTS</p>
+
+      <h2 class="reveal">
+        Loved for the details.<br>
+        <em>Remembered for the feeling.</em>
+      </h2>
+
+
+      <div class="review-wrap reveal">
+
+        <button class="slide-btn" id="prevReview" aria-label="Previous review">←</button>
+
+        <div class="review-stage">
+          <span class="quote">“</span>
+
+          <p id="reviewText">
+            The kind of place where you walk in for a haircut and leave
+            feeling like the best version of yourself.
+          </p>
+
+          <strong id="reviewName">Clara M.</strong>
+
+          <div>
+            <span id="reviewStars">★★★★★</span>
+          </div>
+        </div>
+
+        <button class="slide-btn" id="nextReview" aria-label="Next review">→</button>
+
+      </div>
+
+      <p class="demo-note">
+        All testimonials are fictional and used only for demonstration purposes.
+      </p>
+
+    </section>
+
+
+    <!-- ================= BOOKING ================= -->
+    <section class="section booking" id="booking">
+
+      <div class="booking-title reveal">
+        <p class="kicker dark">RESERVE YOUR MOMENT</p>
+
+        <h2>
+          Your next look<br>
+          starts <em>here.</em>
+        </h2>
+
+        <p>
+          Select your experience and create a moment that's entirely yours.
+          This booking system is a visual demonstration.
+        </p>
+      </div>
+
+
+      <form class="booking-form reveal" id="bookingForm">
+
+        <div class="field">
+          <label for="service">SELECT A SERVICE</label>
+          <select id="service" required>
+            <option value="">Choose your service</option>
+            <option value="Signature Haircut">Signature Haircut</option>
+            <option value="Hair Coloring">Hair Coloring</option>
+            <option value="Styling & Blowout">Styling & Blowout</option>
+            <option value="Hair Treatment">Hair Treatment</option>
+            <option value="Nails & Beauty">Nails & Beauty</option>
+            <option value="Bridal Services">Bridal Services</option>
+          </select>
+        </div>
+
+
+        <div class="field">
+          <label for="artist">SELECT YOUR ARTIST</label>
+          <select id="artist" required>
+            <option value="">Choose an artist</option>
+            <option>Sofia Laurent</option>
+            <option>Maya Reed</option>
+            <option>Elena Rossi</option>
+            <option>Naomi Blake</option>
+          </select>
+        </div>
+
+
+        <div class="field-row">
+
+          <div class="field">
+            <label for="date">DATE</label>
+            <input type="date" id="date" required>
+          </div>
+
+          <div class="field">
+            <label for="time">TIME</label>
+            <select id="time" required>
+              <option value="">Select time</option>
+              <option>09:00 AM</option>
+              <option>11:00 AM</option>
+              <option>01:00 PM</option>
+              <option>03:00 PM</option>
+              <option>05:00 PM</option>
+            </select>
+          </div>
+
+        </div>
+
+
+        <div class="field">
+          <label for="guestName">YOUR NAME</label>
+          <input type="text" id="guestName" placeholder="Enter your name" required>
+        </div>
+
+
+        <div class="field">
+          <label for="email">EMAIL ADDRESS</label>
+          <input type="email" id="email" placeholder="you@example.com" required>
+        </div>
+
+
+        <button type="submit" class="btn btn-dark">
+          Request Your Experience →
+        </button>
+
+        <div class="form-message" id="formMessage"></div>
+
+        <small>
+          This is a fictional demonstration. No real appointment will be created.
+        </small>
+
+      </form>
+
+    </section>
+
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="final-cta">
+
+      <p class="kicker">YOUR MOMENT AWAITS</p>
+
+      <h2>
+        Your next look<br>
+        <em>starts here.</em>
+      </h2>
+
+      <a href="#booking" class="btn btn-gold">
+        Book Your Experience →
+      </a>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+
+      <div class="reveal">
+        <p class="kicker">COME SAY HELLO</p>
+
+        <h2>
+          We'd love to<br>
+          <em>welcome you.</em>
+        </h2>
+      </div>
+
+
+      <div class="contact-info reveal">
+
+        <div>
+          <span>OUR STUDIO</span>
+          <p>
+            100 Lumière Avenue<br>
+            New York, NY 10001
+          </p>
+        </div>
+
+        <div>
+          <span>CONTACT</span>
+          <p>
+            +1 (555) 018-2026<br>
+            hello@lumiere-demo.com
+          </p>
+        </div>
+
+        <div>
+          <span>OPENING HOURS</span>
+          <p>
+            Tuesday — Friday: 9AM — 7PM<br>
+            Saturday: 9AM — 5PM
+          </p>
+        </div>
+
+        <small>
+          All contact information and addresses on this website are fictional
+          and used exclusively for this demonstration project.
+        </small>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+
+    <div class="footer-top">
+
+      <a href="#home" class="brand">
+        LUMI<span>È</span>RE
+      </a>
+
+      <div>
+        <a href="#home">Instagram ↗</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Book Now</a>
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <span>© 2026 LUMIÈRE BEAUTY STUDIO</span>
+      <span>FICTIONAL DEMONSTRATION PROJECT — PORTFOLIO USE</span>
+    </div>
+
+  </footer>
+
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox">
+    <button id="closeLightbox" aria-label="Close gallery">×</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
